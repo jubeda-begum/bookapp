@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Manager</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Add Book</h2>
+        <form id="bookForm">
+            <input type="text" id="title" placeholder="Title" required />
+            <input type="text" id="author" placeholder="Author" required />
+            <input type="number" id="price" placeholder="Price" required />
+            <input type="text" id="image" placeholder="Image URL" required />
+            <button type="submit">Add</button>
+        </form>
+    </div>
+    <div class="main">
+        <h1>Books</h1>
+        <div id="bookList" class="grid"></div>
+    </div>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
